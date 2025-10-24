@@ -1,0 +1,4590 @@
+{
+  "id": "ab2eeacc-a93c-4360-9e9a-6c44d95d5eba",
+  "name": "ai",
+  "metadata": {
+    "sourceFile": "D:\\hello\\presenton-ts\\examples\\deck\\ai.pptx",
+    "createdAt": "2025-10-24T00:37:35.203Z",
+    "slideCount": 8,
+    "slideWidth": 1280,
+    "slideHeight": 720
+  },
+  "theme": {
+    "fonts": {
+      "title": "Calibri",
+      "body": "Calibri"
+    },
+    "colors": {
+      "dark1": "#000000",
+      "light1": "#FFFFFF",
+      "dark2": "#1F497D",
+      "light2": "#EEECE1",
+      "accent1": "#4F81BD",
+      "accent2": "#C0504D",
+      "accent3": "#9BBB59",
+      "accent4": "#8064A2",
+      "accent5": "#4BACC6",
+      "accent6": "#F79646",
+      "hyperlink": "#0000FF",
+      "followedHyperlink": "#800080"
+    }
+  },
+  "slides": [
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 0,
+            "y": 952,
+            "w": 1702,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 1",
+          "style": {
+            "fillColor": "#1E4CD9",
+            "borderRadius": 5
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 160,
+            "w": 681,
+            "h": 157
+          },
+          "name": "Rounded Rectangle 2",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 358,
+            "w": 681,
+            "h": 157
+          },
+          "name": "Rounded Rectangle 3",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 557,
+            "w": 681,
+            "h": 157
+          },
+          "name": "Rounded Rectangle 4",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "body",
+          "text": "What Is AI?",
+          "length": 10,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 246,
+            "w": 386,
+            "h": 81
+          },
+          "name": "TextBox 5"
+        },
+        {
+          "type": "body",
+          "text": "Artificial Intelligence simulates human intelligence through machines, enabling systems to learn, reason, and solve problems autonomously. It encompasses diverse capabilities from perception to language understanding.",
+          "length": 288,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 368,
+            "w": 682,
+            "h": 197
+          },
+          "name": "TextBox 6"
+        },
+        {
+          "type": "body",
+          "text": "Core Capabilities",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 186,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 10"
+        },
+        {
+          "type": "body",
+          "text": "Learning, reasoning, problem-solving, perception, and language understanding replicate human cognition",
+          "length": 98,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 229,
+            "w": 539,
+            "h": 63
+          },
+          "name": "TextBox 11"
+        },
+        {
+          "type": "body",
+          "text": "Key Subfields",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 384,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 12"
+        },
+        {
+          "type": "body",
+          "text": "Machine learning, natural language processing, and robotics drive AI innovation and applications",
+          "length": 98,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 427,
+            "w": 539,
+            "h": 63
+          },
+          "name": "TextBox 13"
+        },
+        {
+          "type": "body",
+          "text": "Primary Objective",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 584,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 14"
+        },
+        {
+          "type": "body",
+          "text": "Automates complex tasks that traditionally require human intelligence and decision-making",
+          "length": 98,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 626,
+            "w": 539,
+            "h": 63
+          },
+          "name": "TextBox 15"
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 186,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 384,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 584,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        }
+      ],
+      "_internal": {
+        "id": "ba05ad80-ae77-44a5-88cd-2e69bbea291c",
+        "name": "Slide from ppt/slides/slide1.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 0,
+              "top": 716,
+              "width": 1280,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "1E4CD9",
+              "opacity": 1
+            },
+            "borderRadius": 5,
+            "isIcon": false,
+            "name": "Rounded Rectangle 1"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 120,
+              "width": 512,
+              "height": 118
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 2"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 269,
+              "width": 512,
+              "height": 118
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 3"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 419,
+              "width": 512,
+              "height": 118
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 4"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 185,
+              "width": 290,
+              "height": 61
+            },
+            "paragraphs": [
+              {
+                "text": "What Is AI?",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 5"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 277,
+              "width": 513,
+              "height": 148
+            },
+            "paragraphs": [
+              {
+                "text": "Artificial Intelligence simulates human intelligence through machines, enabling systems to learn, reason, and solve problems autonomously. It encompasses diverse capabilities from perception to language understanding.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 6"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 140,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Core Capabilities",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 10"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 172,
+              "width": 405,
+              "height": 47
+            },
+            "paragraphs": [
+              {
+                "text": "Learning, reasoning, problem-solving, perception, and language understanding replicate human cognition",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 11"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 289,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Key Subfields",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 12"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 321,
+              "width": 405,
+              "height": 47
+            },
+            "paragraphs": [
+              {
+                "text": "Machine learning, natural language processing, and robotics drive AI innovation and applications",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 13"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 439,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Primary Objective",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 14"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 471,
+              "width": 405,
+              "height": 47
+            },
+            "paragraphs": [
+              {
+                "text": "Automates complex tasks that traditionally require human intelligence and decision-making",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 15"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 140,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 289,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId2.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 439,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId3.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content2": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content3": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content4": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content5": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content6": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content7": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image2": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image3": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "content2",
+            "content3",
+            "content4",
+            "content5",
+            "content6",
+            "content7",
+            "image",
+            "image2",
+            "image3"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 53,
+            "y": 374,
+            "w": 211,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 5",
+          "style": {
+            "fillColor": "#1E4CD9",
+            "borderRadius": 16
+          }
+        },
+        {
+          "type": "body",
+          "text": "An overview of AI: its history, current applications, and future trends—exploring how artificial intelligence shapes technology and transforms industries worldwide.",
+          "length": 162,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 53,
+            "y": 400,
+            "w": 767,
+            "h": 118
+          },
+          "name": "TextBox 6"
+        },
+        {
+          "type": "body",
+          "text": "Introduction",
+          "length": 11,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#1E4CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 53,
+            "y": 305,
+            "w": 423,
+            "h": 65
+          },
+          "name": "TextBox 7"
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId1.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 934,
+            "y": 85,
+            "w": 716,
+            "h": 787
+          }
+        }
+      ],
+      "_internal": {
+        "id": "2e284455-d3ac-495d-968f-09c2be6be8a6",
+        "name": "Slide from ppt/slides/slide2.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 40,
+              "top": 281,
+              "width": 159,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "1E4CD9",
+              "opacity": 1
+            },
+            "borderRadius": 16,
+            "isIcon": false,
+            "name": "Rounded Rectangle 5"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 40,
+              "top": 301,
+              "width": 577,
+              "height": 89
+            },
+            "paragraphs": [
+              {
+                "text": "An overview of AI: its history, current applications, and future trends—exploring how artificial intelligence shapes technology and transforms industries worldwide.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 6"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 40,
+              "top": 229,
+              "width": 318,
+              "height": 49
+            },
+            "paragraphs": [
+              {
+                "text": "Introduction",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "1E4CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 7"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 702,
+              "top": 64,
+              "width": 538,
+              "height": 592
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "title2": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "title2",
+            "image"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 0,
+            "y": 952,
+            "w": 1702,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 1",
+          "style": {
+            "fillColor": "#1E4CD9",
+            "borderRadius": 10
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 821,
+            "y": 137,
+            "w": 798,
+            "h": 685
+          },
+          "name": "Rounded Rectangle 2",
+          "style": {
+            "fillColor": "#FFFFFF"
+          }
+        },
+        {
+          "type": "body",
+          "text": "Historical Milestones in AI",
+          "length": 16,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 302,
+            "w": 630,
+            "h": 161
+          },
+          "name": "TextBox 4"
+        },
+        {
+          "type": "body",
+          "text": "A chronological journey through the pivotal moments that shaped artificial intelligence—from theoretical foundations to modern applications. Each milestone represents a transformative leap in how machines learn, reason, and interact with the world.",
+          "length": 300,
+          "style": {
+            "fontSize": 16,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 483,
+            "w": 630,
+            "h": 174
+          },
+          "name": "TextBox 5"
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId1.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 821,
+            "y": 137,
+            "w": 798,
+            "h": 685
+          }
+        }
+      ],
+      "_internal": {
+        "id": "3e1224a5-dd6a-43bb-a583-6be40660bf34",
+        "name": "Slide from ppt/slides/slide3.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 0,
+              "top": 716,
+              "width": 1280,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "1E4CD9",
+              "opacity": 1
+            },
+            "borderRadius": 10,
+            "isIcon": false,
+            "name": "Rounded Rectangle 1"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 617,
+              "top": 103,
+              "width": 600,
+              "height": 515
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "FFFFFF",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 2"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 227,
+              "width": 474,
+              "height": 121
+            },
+            "paragraphs": [
+              {
+                "text": "Historical Milestones in AI",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 4"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 363,
+              "width": 474,
+              "height": 131
+            },
+            "paragraphs": [
+              {
+                "text": "A chronological journey through the pivotal moments that shaped artificial intelligence—from theoretical foundations to modern applications. Each milestone represents a transformative leap in how machines learn, reason, and interact with the world.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 16,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 5"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 617,
+              "top": 103,
+              "width": 600,
+              "height": 515
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "image"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 3,
+            "y": 950,
+            "w": 1697,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 1",
+          "style": {
+            "fillColor": "#1E4CD9",
+            "borderRadius": 5
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 862,
+            "y": 68,
+            "w": 366,
+            "h": 219
+          },
+          "name": "Rounded Rectangle 2",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 1249,
+            "y": 68,
+            "w": 366,
+            "h": 219
+          },
+          "name": "Rounded Rectangle 3",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 862,
+            "y": 309,
+            "w": 366,
+            "h": 257
+          },
+          "name": "Rounded Rectangle 4",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 1249,
+            "y": 309,
+            "w": 366,
+            "h": 257
+          },
+          "name": "Rounded Rectangle 5",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 862,
+            "y": 587,
+            "w": 366,
+            "h": 219
+          },
+          "name": "Rounded Rectangle 6",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1024,
+            "y": 206,
+            "w": 43,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 7",
+          "style": {
+            "color": "#234CD9"
+          }
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1411,
+            "y": 206,
+            "w": 43,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 8",
+          "style": {
+            "color": "#234CD9"
+          }
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1024,
+            "y": 484,
+            "w": 43,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 9",
+          "style": {
+            "color": "#234CD9"
+          }
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1411,
+            "y": 447,
+            "w": 43,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 10",
+          "style": {
+            "color": "#234CD9"
+          }
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1024,
+            "y": 725,
+            "w": 43,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 11",
+          "style": {
+            "color": "#234CD9"
+          }
+        },
+        {
+          "type": "body",
+          "text": "AI Core Technologies",
+          "length": 18,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#1E4CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 88,
+            "y": 235,
+            "w": 705,
+            "h": 81
+          },
+          "name": "TextBox 12"
+        },
+        {
+          "type": "body",
+          "text": "Modern artificial intelligence relies on five fundamental technologies that enable machines to learn, perceive, and interact. These interconnected systems drive innovation across industries, from automated decision-making to human-computer interaction.",
+          "length": 288,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#334155",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 88,
+            "y": 358,
+            "w": 682,
+            "h": 197
+          },
+          "name": "TextBox 13"
+        },
+        {
+          "type": "body",
+          "text": "Machine Learning",
+          "length": 15,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 934,
+            "y": 164,
+            "w": 223,
+            "h": 39
+          },
+          "name": "TextBox 19"
+        },
+        {
+          "type": "body",
+          "text": "Algorithms that learn patterns from data without explicit programming",
+          "length": 70,
+          "style": {
+            "fontSize": 12,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 878,
+            "y": 222,
+            "w": 335,
+            "h": 45
+          },
+          "name": "TextBox 20"
+        },
+        {
+          "type": "body",
+          "text": "Deep Learning",
+          "length": 13,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1341,
+            "y": 164,
+            "w": 184,
+            "h": 39
+          },
+          "name": "TextBox 21"
+        },
+        {
+          "type": "body",
+          "text": "Multi-layered neural networks that process complex data structures",
+          "length": 70,
+          "style": {
+            "fontSize": 12,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1265,
+            "y": 222,
+            "w": 335,
+            "h": 45
+          },
+          "name": "TextBox 22"
+        },
+        {
+          "type": "body",
+          "text": "Natural Language Processing",
+          "length": 46,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 878,
+            "y": 404,
+            "w": 335,
+            "h": 76
+          },
+          "name": "TextBox 23"
+        },
+        {
+          "type": "body",
+          "text": "Understanding and generating human language for communication",
+          "length": 70,
+          "style": {
+            "fontSize": 12,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 878,
+            "y": 500,
+            "w": 335,
+            "h": 45
+          },
+          "name": "TextBox 24"
+        },
+        {
+          "type": "body",
+          "text": "Computer Vision",
+          "length": 14,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1329,
+            "y": 404,
+            "w": 209,
+            "h": 39
+          },
+          "name": "TextBox 25"
+        },
+        {
+          "type": "body",
+          "text": "Interpreting visual information from images and video sources",
+          "length": 70,
+          "style": {
+            "fontSize": 12,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1265,
+            "y": 463,
+            "w": 335,
+            "h": 45
+          },
+          "name": "TextBox 26"
+        },
+        {
+          "type": "body",
+          "text": "Reinforcement Learning",
+          "length": 21,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 894,
+            "y": 682,
+            "w": 303,
+            "h": 39
+          },
+          "name": "TextBox 27"
+        },
+        {
+          "type": "body",
+          "text": "Trial-and-error learning to optimize decisions and actions",
+          "length": 70,
+          "style": {
+            "fontSize": 12,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 878,
+            "y": 741,
+            "w": 335,
+            "h": 45
+          },
+          "name": "TextBox 28"
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1013,
+            "y": 89,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1400,
+            "y": 89,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1013,
+            "y": 330,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1400,
+            "y": 330,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 1013,
+            "y": 608,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        }
+      ],
+      "_internal": {
+        "id": "037477d0-9371-41ec-8e7f-028b3d3761a3",
+        "name": "Slide from ppt/slides/slide4.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 2,
+              "top": 714,
+              "width": 1276,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "1E4CD9",
+              "opacity": 1
+            },
+            "borderRadius": 5,
+            "isIcon": false,
+            "name": "Rounded Rectangle 1"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 648,
+              "top": 51,
+              "width": 275,
+              "height": 165
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 2"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 939,
+              "top": 51,
+              "width": 275,
+              "height": 165
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 3"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 648,
+              "top": 232,
+              "width": 275,
+              "height": 193
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 4"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 939,
+              "top": 232,
+              "width": 275,
+              "height": 193
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 5"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 648,
+              "top": 441,
+              "width": 275,
+              "height": 165
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 6"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 770,
+              "top": 155,
+              "width": 32,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "234CD9",
+              "opacity": 1
+            },
+            "borderRadius": 21,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "name": "Rounded Rectangle 7"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 1061,
+              "top": 155,
+              "width": 32,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "234CD9",
+              "opacity": 1
+            },
+            "borderRadius": 21,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "name": "Rounded Rectangle 8"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 770,
+              "top": 364,
+              "width": 32,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "234CD9",
+              "opacity": 1
+            },
+            "borderRadius": 21,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "name": "Rounded Rectangle 9"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 1061,
+              "top": 336,
+              "width": 32,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "234CD9",
+              "opacity": 1
+            },
+            "borderRadius": 21,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "name": "Rounded Rectangle 10"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 770,
+              "top": 545,
+              "width": 32,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "234CD9",
+              "opacity": 1
+            },
+            "borderRadius": 21,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "name": "Rounded Rectangle 11"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 66,
+              "top": 177,
+              "width": 530,
+              "height": 61
+            },
+            "paragraphs": [
+              {
+                "text": "AI Core Technologies",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "1E4CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 12"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 66,
+              "top": 269,
+              "width": 513,
+              "height": 148
+            },
+            "paragraphs": [
+              {
+                "text": "Modern artificial intelligence relies on five fundamental technologies that enable machines to learn, perceive, and interact. These interconnected systems drive innovation across industries, from automated decision-making to human-computer interaction.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "334155",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 13"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 702,
+              "top": 123,
+              "width": 168,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Machine Learning",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 19"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 660,
+              "top": 167,
+              "width": 252,
+              "height": 34
+            },
+            "paragraphs": [
+              {
+                "text": "Algorithms that learn patterns from data without explicit programming",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 12,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 20"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 1008,
+              "top": 123,
+              "width": 138,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Deep Learning",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 21"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 951,
+              "top": 167,
+              "width": 252,
+              "height": 34
+            },
+            "paragraphs": [
+              {
+                "text": "Multi-layered neural networks that process complex data structures",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 12,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 22"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 660,
+              "top": 304,
+              "width": 252,
+              "height": 57
+            },
+            "paragraphs": [
+              {
+                "text": "Natural Language Processing",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 23"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 660,
+              "top": 376,
+              "width": 252,
+              "height": 34
+            },
+            "paragraphs": [
+              {
+                "text": "Understanding and generating human language for communication",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 12,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 24"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 999,
+              "top": 304,
+              "width": 157,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Computer Vision",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 25"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 951,
+              "top": 348,
+              "width": 252,
+              "height": 34
+            },
+            "paragraphs": [
+              {
+                "text": "Interpreting visual information from images and video sources",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 12,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 26"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 672,
+              "top": 513,
+              "width": 228,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Reinforcement Learning",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 27"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 660,
+              "top": 557,
+              "width": 252,
+              "height": 34
+            },
+            "paragraphs": [
+              {
+                "text": "Trial-and-error learning to optimize decisions and actions",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 12,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 28"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 762,
+              "top": 67,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 1053,
+              "top": 67,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId2.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 762,
+              "top": 248,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId3.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 1053,
+              "top": 248,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId4.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 762,
+              "top": 457,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId5.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content2": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content3": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content4": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content5": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content6": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content7": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content8": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content9": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content10": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content11": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image2": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image3": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image4": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image5": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "content2",
+            "content3",
+            "content4",
+            "content5",
+            "content6",
+            "content7",
+            "content8",
+            "content9",
+            "content10",
+            "content11",
+            "image",
+            "image2",
+            "image3",
+            "image4",
+            "image5"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 0,
+            "y": 952,
+            "w": 1702,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 1",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 5
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 149,
+            "y": 298,
+            "w": 319,
+            "h": 295
+          },
+          "name": "Rounded Rectangle 2",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 872,
+            "y": 298,
+            "w": 319,
+            "h": 295
+          },
+          "name": "Rounded Rectangle 3",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 511,
+            "y": 535,
+            "w": 319,
+            "h": 295
+          },
+          "name": "Rounded Rectangle 4",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 1234,
+            "y": 535,
+            "w": 319,
+            "h": 295
+          },
+          "name": "Rounded Rectangle 5",
+          "style": {
+            "fillColor": "#F5F8FE"
+          }
+        },
+        {
+          "type": "body",
+          "text": "Current Applications of AI",
+          "length": 40,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 106,
+            "w": 1533,
+            "h": 81
+          },
+          "name": "TextBox 10"
+        },
+        {
+          "type": "body",
+          "text": "Healthcare",
+          "length": 17,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 176,
+            "y": 313,
+            "w": 267,
+            "h": 39
+          },
+          "name": "TextBox 11"
+        },
+        {
+          "type": "body",
+          "text": "Disease diagnosis with advanced imaging analysis, drug discovery acceleration, and personalized medicine tailored to individual patient needs.",
+          "length": 192,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 176,
+            "y": 366,
+            "w": 267,
+            "h": 214
+          },
+          "name": "TextBox 12"
+        },
+        {
+          "type": "body",
+          "text": "Finance",
+          "length": 17,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 537,
+            "y": 565,
+            "w": 267,
+            "h": 39
+          },
+          "name": "TextBox 13"
+        },
+        {
+          "type": "body",
+          "text": "Fraud detection systems protecting transactions, algorithmic trading for market optimization, and comprehensive risk assessment analytics.",
+          "length": 168,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 537,
+            "y": 618,
+            "w": 267,
+            "h": 184
+          },
+          "name": "TextBox 14"
+        },
+        {
+          "type": "body",
+          "text": "Transportation",
+          "length": 17,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 899,
+            "y": 329,
+            "w": 267,
+            "h": 39
+          },
+          "name": "TextBox 15"
+        },
+        {
+          "type": "body",
+          "text": "Autonomous vehicles transforming mobility, intelligent route optimization reducing travel time and fuel consumption.",
+          "length": 168,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 899,
+            "y": 382,
+            "w": 267,
+            "h": 184
+          },
+          "name": "TextBox 16"
+        },
+        {
+          "type": "body",
+          "text": "Retail & Customer Service",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1261,
+            "y": 531,
+            "w": 267,
+            "h": 76
+          },
+          "name": "TextBox 17"
+        },
+        {
+          "type": "body",
+          "text": "Smart recommendation systems, efficient inventory management, AI-powered chatbots, and virtual assistants enhancing customer experience.",
+          "length": 192,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "center"
+          },
+          "position": {
+            "x": 1261,
+            "y": 621,
+            "w": 267,
+            "h": 214
+          },
+          "name": "TextBox 18"
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId1.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 149,
+            "y": 593,
+            "w": 319,
+            "h": 237
+          }
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId2.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 511,
+            "y": 298,
+            "w": 319,
+            "h": 237
+          }
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId3.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 872,
+            "y": 593,
+            "w": 319,
+            "h": 237
+          }
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId4.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 1234,
+            "y": 298,
+            "w": 319,
+            "h": 237
+          }
+        }
+      ],
+      "_internal": {
+        "id": "c80765a2-b689-466a-afc8-0e16e62d0961",
+        "name": "Slide from ppt/slides/slide5.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 0,
+              "top": 716,
+              "width": 1280,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 5,
+            "isIcon": false,
+            "name": "Rounded Rectangle 1"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 112,
+              "top": 224,
+              "width": 240,
+              "height": 222
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 2"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 656,
+              "top": 224,
+              "width": 240,
+              "height": 222
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 3"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 384,
+              "top": 402,
+              "width": 240,
+              "height": 222
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 4"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 928,
+              "top": 402,
+              "width": 240,
+              "height": 222
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 0,
+            "isIcon": false,
+            "name": "Rounded Rectangle 5"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 80,
+              "width": 1153,
+              "height": 61
+            },
+            "paragraphs": [
+              {
+                "text": "Current Applications of AI",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 10"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 132,
+              "top": 235,
+              "width": 201,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Healthcare",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 11"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 132,
+              "top": 275,
+              "width": 201,
+              "height": 161
+            },
+            "paragraphs": [
+              {
+                "text": "Disease diagnosis with advanced imaging analysis, drug discovery acceleration, and personalized medicine tailored to individual patient needs.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 12"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 404,
+              "top": 425,
+              "width": 201,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Finance",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 13"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 404,
+              "top": 465,
+              "width": 201,
+              "height": 138
+            },
+            "paragraphs": [
+              {
+                "text": "Fraud detection systems protecting transactions, algorithmic trading for market optimization, and comprehensive risk assessment analytics.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 14"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 676,
+              "top": 247,
+              "width": 201,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Transportation",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 15"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 676,
+              "top": 287,
+              "width": 201,
+              "height": 138
+            },
+            "paragraphs": [
+              {
+                "text": "Autonomous vehicles transforming mobility, intelligent route optimization reducing travel time and fuel consumption.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 16"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 948,
+              "top": 399,
+              "width": 201,
+              "height": 57
+            },
+            "paragraphs": [
+              {
+                "text": "Retail & Customer Service",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 17"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 948,
+              "top": 467,
+              "width": 201,
+              "height": 161
+            },
+            "paragraphs": [
+              {
+                "text": "Smart recommendation systems, efficient inventory management, AI-powered chatbots, and virtual assistants enhancing customer experience.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "center"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 18"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 112,
+              "top": 446,
+              "width": 240,
+              "height": 178
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 384,
+              "top": 224,
+              "width": 240,
+              "height": 178
+            },
+            "picture": {
+              "path": "placeholder_rId2.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 656,
+              "top": 446,
+              "width": 240,
+              "height": 178
+            },
+            "picture": {
+              "path": "placeholder_rId3.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 928,
+              "top": 224,
+              "width": 240,
+              "height": 178
+            },
+            "picture": {
+              "path": "placeholder_rId4.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content2": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content3": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content4": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content5": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content6": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content7": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content8": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image2": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image3": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image4": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "content2",
+            "content3",
+            "content4",
+            "content5",
+            "content6",
+            "content7",
+            "content8",
+            "image",
+            "image2",
+            "image3",
+            "image4"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "body",
+          "text": "Societal Impact of AI",
+          "length": 18,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#1E4CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 936,
+            "y": 169,
+            "w": 682,
+            "h": 161
+          },
+          "name": "TextBox 2"
+        },
+        {
+          "type": "body",
+          "text": "AI is driving increased efficiency and productivity across industries, transforming how we work and live. While it creates new job roles and reshapes existing ones, it also raises critical ethical concerns around bias, privacy, and transparency. These challenges highlight the urgent need for responsible AI development and robust regulatory frameworks to ensure technology serves society equitably.",
+          "length": 480,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#334155",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 936,
+            "y": 392,
+            "w": 682,
+            "h": 313
+          },
+          "name": "TextBox 3"
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId1.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 85,
+            "y": 202,
+            "w": 681,
+            "h": 511
+          }
+        }
+      ],
+      "_internal": {
+        "id": "a517c53c-12ed-4c9a-8c7a-58caf6c70a8c",
+        "name": "Slide from ppt/slides/slide6.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 704,
+              "top": 127,
+              "width": 513,
+              "height": 121
+            },
+            "paragraphs": [
+              {
+                "text": "Societal Impact of AI",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "1E4CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 2"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 704,
+              "top": 295,
+              "width": 513,
+              "height": 235
+            },
+            "paragraphs": [
+              {
+                "text": "AI is driving increased efficiency and productivity across industries, transforming how we work and live. While it creates new job roles and reshapes existing ones, it also raises critical ethical concerns around bias, privacy, and transparency. These challenges highlight the urgent need for responsible AI development and robust regulatory frameworks to ensure technology serves society equitably.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "334155",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 3"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 64,
+              "top": 152,
+              "width": 512,
+              "height": 384
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "image"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "shape",
+          "position": {
+            "x": 0,
+            "y": 952,
+            "w": 1702,
+            "h": 5
+          },
+          "name": "Rounded Rectangle 1",
+          "style": {
+            "fillColor": "#1E4CD9",
+            "borderRadius": 5
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 114,
+            "w": 681,
+            "h": 188
+          },
+          "name": "Rounded Rectangle 2",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 343,
+            "w": 681,
+            "h": 188
+          },
+          "name": "Rounded Rectangle 3",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "shape",
+          "position": {
+            "x": 936,
+            "y": 572,
+            "w": 681,
+            "h": 188
+          },
+          "name": "Rounded Rectangle 4",
+          "style": {
+            "fillColor": "#F5F8FE",
+            "borderRadius": 1
+          }
+        },
+        {
+          "type": "body",
+          "text": "Future Trends in AI",
+          "length": 17,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 266,
+            "w": 641,
+            "h": 81
+          },
+          "name": "TextBox 5"
+        },
+        {
+          "type": "body",
+          "text": "The AI landscape is rapidly evolving with transformative developments across multiple domains, from enhanced model capabilities to ethical frameworks and creative applications.",
+          "length": 240,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 85,
+            "y": 388,
+            "w": 682,
+            "h": 157
+          },
+          "name": "TextBox 6"
+        },
+        {
+          "type": "body",
+          "text": "Advanced AI Models & IoT",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 141,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 10"
+        },
+        {
+          "type": "body",
+          "text": "General AI and multimodal models are advancing rapidly, while integration with IoT and edge computing enables real-time processing at scale.",
+          "length": 147,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 184,
+            "w": 539,
+            "h": 93
+          },
+          "name": "TextBox 11"
+        },
+        {
+          "type": "body",
+          "text": "Transparency & Innovation",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 370,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 12"
+        },
+        {
+          "type": "body",
+          "text": "Improved explainability in AI systems builds trust, while expansion into creative fields and scientific research unlocks new possibilities.",
+          "length": 147,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 412,
+            "w": 539,
+            "h": 93
+          },
+          "name": "TextBox 13"
+        },
+        {
+          "type": "body",
+          "text": "Ethical AI Development",
+          "length": 34,
+          "style": {
+            "fontSize": 20,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 599,
+            "w": 539,
+            "h": 39
+          },
+          "name": "TextBox 14"
+        },
+        {
+          "type": "body",
+          "text": "Ongoing commitment to responsible AI practices ensures technology serves humanity with fairness, accountability, and transparency.",
+          "length": 147,
+          "style": {
+            "fontSize": 14,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#234CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 1053,
+            "y": 641,
+            "w": 539,
+            "h": 93
+          },
+          "name": "TextBox 15"
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 141,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 370,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        },
+        {
+          "type": "icon",
+          "iconQuery": "default-icon",
+          "position": {
+            "x": 963,
+            "y": 599,
+            "w": 64,
+            "h": 64
+          },
+          "style": {}
+        }
+      ],
+      "_internal": {
+        "id": "954ad484-baac-4576-8dca-28ce182678ba",
+        "name": "Slide from ppt/slides/slide7.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 0,
+              "top": 716,
+              "width": 1280,
+              "height": 4
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "1E4CD9",
+              "opacity": 1
+            },
+            "borderRadius": 5,
+            "isIcon": false,
+            "name": "Rounded Rectangle 1"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 86,
+              "width": 512,
+              "height": 141
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 2"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 258,
+              "width": 512,
+              "height": 141
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 3"
+          },
+          {
+            "shapeType": "autoshape",
+            "position": {
+              "left": 704,
+              "top": 430,
+              "width": 512,
+              "height": 141
+            },
+            "type": "rectangle",
+            "fill": {
+              "color": "F5F8FE",
+              "opacity": 1
+            },
+            "borderRadius": 1,
+            "isIcon": false,
+            "name": "Rounded Rectangle 4"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 200,
+              "width": 482,
+              "height": 61
+            },
+            "paragraphs": [
+              {
+                "text": "Future Trends in AI",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 5"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 64,
+              "top": 292,
+              "width": 513,
+              "height": 118
+            },
+            "paragraphs": [
+              {
+                "text": "The AI landscape is rapidly evolving with transformative developments across multiple domains, from enhanced model capabilities to ethical frameworks and creative applications.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 6"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 106,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Advanced AI Models & IoT",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 10"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 138,
+              "width": 405,
+              "height": 70
+            },
+            "paragraphs": [
+              {
+                "text": "General AI and multimodal models are advancing rapidly, while integration with IoT and edge computing enables real-time processing at scale.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 11"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 278,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Transparency & Innovation",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 12"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 310,
+              "width": 405,
+              "height": 70
+            },
+            "paragraphs": [
+              {
+                "text": "Improved explainability in AI systems builds trust, while expansion into creative fields and scientific research unlocks new possibilities.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 13"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 450,
+              "width": 405,
+              "height": 29
+            },
+            "paragraphs": [
+              {
+                "text": "Ethical AI Development",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 20,
+                  "color": "234CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 14"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 792,
+              "top": 482,
+              "width": 405,
+              "height": 70
+            },
+            "paragraphs": [
+              {
+                "text": "Ongoing commitment to responsible AI practices ensures technology serves humanity with fairness, accountability, and transparency.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 14,
+                  "color": "234CD9",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 15"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 106,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 278,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId2.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 724,
+              "top": 450,
+              "width": 48,
+              "height": 48
+            },
+            "picture": {
+              "path": "placeholder_rId3.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": true,
+            "iconQuery": "default-icon",
+            "type": "icon"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content2": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content3": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content4": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content5": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content6": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "content7": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image2": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            },
+            "image3": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "content2",
+            "content3",
+            "content4",
+            "content5",
+            "content6",
+            "content7",
+            "image",
+            "image2",
+            "image3"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    },
+    {
+      "layout": "Title and Content",
+      "elements": [
+        {
+          "type": "body",
+          "text": "Conclusion",
+          "length": 18,
+          "style": {
+            "fontSize": 48,
+            "fontName": "Montserrat",
+            "bold": true,
+            "italic": false,
+            "color": "#1E4CD9",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 936,
+            "y": 170,
+            "w": 682,
+            "h": 81
+          },
+          "name": "TextBox 2"
+        },
+        {
+          "type": "body",
+          "text": "AI has evolved from theoretical concepts to practical, transformative technologies that are reshaping industries and society. Current applications demonstrate unprecedented impact across sectors. Future trends point toward more powerful, integrated, and ethical AI systems that promise enhanced capabilities. Continuous learning and adaptation remain essential for organizations and individuals to leverage AI's full potential and stay competitive in an AI-driven world.",
+          "length": 576,
+          "style": {
+            "fontSize": 18,
+            "fontName": "Montserrat",
+            "bold": false,
+            "italic": false,
+            "color": "#334155",
+            "alignment": "left"
+          },
+          "position": {
+            "x": 936,
+            "y": 314,
+            "w": 682,
+            "h": 391
+          },
+          "name": "TextBox 3"
+        },
+        {
+          "type": "image",
+          "imageUrl": "placeholder_rId1.jpg",
+          "imagePrompt": "",
+          "position": {
+            "x": 85,
+            "y": 202,
+            "w": 681,
+            "h": 511
+          }
+        }
+      ],
+      "_internal": {
+        "id": "458b39e0-3c85-4d86-983d-f142164c4a83",
+        "name": "Slide from ppt/slides/slide8.xml",
+        "layoutType": "content",
+        "layoutId": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "background": {
+          "color": "FFFFFF",
+          "opacity": 1
+        },
+        "shapes": [
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 704,
+              "top": 128,
+              "width": 513,
+              "height": 61
+            },
+            "paragraphs": [
+              {
+                "text": "Conclusion",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 48,
+                  "color": "1E4CD9",
+                  "bold": true,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 700
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 2"
+          },
+          {
+            "shapeType": "textbox",
+            "position": {
+              "left": 704,
+              "top": 236,
+              "width": 513,
+              "height": 294
+            },
+            "paragraphs": [
+              {
+                "text": "AI has evolved from theoretical concepts to practical, transformative technologies that are reshaping industries and society. Current applications demonstrate unprecedented impact across sectors. Future trends point toward more powerful, integrated, and ethical AI systems that promise enhanced capabilities. Continuous learning and adaptation remain essential for organizations and individuals to leverage AI's full potential and stay competitive in an AI-driven world.",
+                "font": {
+                  "name": "Montserrat",
+                  "size": 18,
+                  "color": "334155",
+                  "bold": false,
+                  "italic": false,
+                  "underline": false,
+                  "fontWeight": 400
+                },
+                "alignment": "left"
+              }
+            ],
+            "textWrap": true,
+            "name": "TextBox 3"
+          },
+          {
+            "shapeType": "picture",
+            "position": {
+              "left": 64,
+              "top": 152,
+              "width": 512,
+              "height": 384
+            },
+            "picture": {
+              "path": "placeholder_rId1.jpg",
+              "isNetwork": false
+            },
+            "clip": true,
+            "isIcon": false,
+            "type": "image"
+          }
+        ],
+        "jsonSchema": {
+          "type": "object",
+          "title": "content layout",
+          "properties": {
+            "title": {
+              "type": "string",
+              "description": "Main title or heading"
+            },
+            "content": {
+              "type": "string",
+              "description": "Content text"
+            },
+            "image": {
+              "type": "object",
+              "properties": {
+                "__image_prompt__": {
+                  "type": "string"
+                },
+                "__image_url__": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "required": [
+            "title",
+            "content",
+            "image"
+          ]
+        },
+        "inheritedStyles": {
+          "colorScheme": {
+            "dark1": "#000000",
+            "light1": "#FFFFFF",
+            "dark2": "#1F497D",
+            "light2": "#EEECE1",
+            "accent1": "#4F81BD",
+            "accent2": "#C0504D",
+            "accent3": "#9BBB59",
+            "accent4": "#8064A2",
+            "accent5": "#4BACC6",
+            "accent6": "#F79646",
+            "hyperlink": "#0000FF",
+            "followedHyperlink": "#800080"
+          },
+          "fonts": {
+            "majorFont": "Calibri",
+            "minorFont": "Calibri"
+          }
+        }
+      }
+    }
+  ],
+  "_internal": {
+    "fonts": [
+      "Calibri"
+    ],
+    "colorScheme": {
+      "dark1": "#000000",
+      "light1": "#FFFFFF",
+      "dark2": "#1F497D",
+      "light2": "#EEECE1",
+      "accent1": "#4F81BD",
+      "accent2": "#C0504D",
+      "accent3": "#9BBB59",
+      "accent4": "#8064A2",
+      "accent5": "#4BACC6",
+      "accent6": "#F79646",
+      "hyperlink": "#0000FF",
+      "followedHyperlink": "#800080"
+    },
+    "themeDefinition": {
+      "name": "Office Theme",
+      "colorScheme": {
+        "dark1": "#000000",
+        "light1": "#FFFFFF",
+        "dark2": "#1F497D",
+        "light2": "#EEECE1",
+        "accent1": "#4F81BD",
+        "accent2": "#C0504D",
+        "accent3": "#9BBB59",
+        "accent4": "#8064A2",
+        "accent5": "#4BACC6",
+        "accent6": "#F79646",
+        "hyperlink": "#0000FF",
+        "followedHyperlink": "#800080"
+      },
+      "fontScheme": {
+        "majorFont": "Calibri",
+        "minorFont": "Calibri"
+      }
+    },
+    "layouts": [
+      {
+        "id": "d420bba8-ec19-4234-bd87-8680df8b631c",
+        "name": "Title Slide",
+        "layoutType": "title",
+        "placeholders": [
+          {
+            "type": "ctrTitle",
+            "position": {
+              "left": 54,
+              "top": 168,
+              "width": 612,
+              "height": 116
+            },
+            "name": "Title 1"
+          },
+          {
+            "type": "subTitle",
+            "position": {
+              "left": 108,
+              "top": 306,
+              "width": 504,
+              "height": 138
+            },
+            "name": "Subtitle 2"
+          }
+        ]
+      },
+      {
+        "id": "d96fd415-7b4f-4cc6-9d05-e1812c05a873",
+        "name": "Title and Vertical Text",
+        "layoutType": "title",
+        "placeholders": []
+      },
+      {
+        "id": "f455a31d-6bff-4925-8e34-9a9b58399078",
+        "name": "Vertical Title and Text",
+        "layoutType": "title",
+        "placeholders": [
+          {
+            "type": "title",
+            "position": {
+              "left": 522,
+              "top": 22,
+              "width": 162,
+              "height": 461
+            },
+            "name": "Vertical Title 1"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 36,
+              "top": 22,
+              "width": 474,
+              "height": 461
+            },
+            "name": "Vertical Text Placeholder 2"
+          }
+        ]
+      },
+      {
+        "id": "3694c0aa-e4ce-4a98-bebc-0fb7c100ddeb",
+        "name": "Title and Content",
+        "layoutType": "title",
+        "placeholders": []
+      },
+      {
+        "id": "b75c1d93-6aa5-46c0-a47f-3964ee27b6a0",
+        "name": "Section Header",
+        "layoutType": "content",
+        "placeholders": [
+          {
+            "type": "title",
+            "position": {
+              "left": 57,
+              "top": 347,
+              "width": 612,
+              "height": 107
+            },
+            "name": "Title 1"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 57,
+              "top": 229,
+              "width": 612,
+              "height": 118
+            },
+            "name": "Text Placeholder 2"
+          }
+        ]
+      },
+      {
+        "id": "1478396d-3e15-4f95-b1cf-beb827dd2417",
+        "name": "Two Content",
+        "layoutType": "two-column",
+        "placeholders": [
+          {
+            "type": "body",
+            "position": {
+              "left": 36,
+              "top": 126,
+              "width": 318,
+              "height": 356
+            },
+            "name": "Content Placeholder 2"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 366,
+              "top": 126,
+              "width": 318,
+              "height": 356
+            },
+            "name": "Content Placeholder 3"
+          }
+        ]
+      },
+      {
+        "id": "79a677d1-64e3-479b-8dc5-02320aaf4b6c",
+        "name": "Comparison",
+        "layoutType": "content",
+        "placeholders": [
+          {
+            "type": "body",
+            "position": {
+              "left": 36,
+              "top": 121,
+              "width": 318,
+              "height": 50
+            },
+            "name": "Text Placeholder 2"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 36,
+              "top": 171,
+              "width": 318,
+              "height": 311
+            },
+            "name": "Content Placeholder 3"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 366,
+              "top": 121,
+              "width": 318,
+              "height": 50
+            },
+            "name": "Text Placeholder 4"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 366,
+              "top": 171,
+              "width": 318,
+              "height": 311
+            },
+            "name": "Content Placeholder 5"
+          }
+        ]
+      },
+      {
+        "id": "4bea2b34-8e4d-42fa-ab30-f210a08f7a45",
+        "name": "Title Only",
+        "layoutType": "title",
+        "placeholders": []
+      },
+      {
+        "id": "d22377c7-82ab-426b-a16b-115565a7e97a",
+        "name": "Blank",
+        "layoutType": "blank",
+        "placeholders": []
+      },
+      {
+        "id": "195ab8c8-8b5c-4723-bd74-f43ae9bfcf75",
+        "name": "Content with Caption",
+        "layoutType": "content",
+        "placeholders": [
+          {
+            "type": "title",
+            "position": {
+              "left": 36,
+              "top": 22,
+              "width": 237,
+              "height": 92
+            },
+            "name": "Title 1"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 282,
+              "top": 22,
+              "width": 403,
+              "height": 461
+            },
+            "name": "Content Placeholder 2"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 36,
+              "top": 113,
+              "width": 237,
+              "height": 369
+            },
+            "name": "Text Placeholder 3"
+          }
+        ]
+      },
+      {
+        "id": "220a7694-bab9-4984-91b7-bae983e4785b",
+        "name": "Picture with Caption",
+        "layoutType": "image-content",
+        "placeholders": [
+          {
+            "type": "title",
+            "position": {
+              "left": 141,
+              "top": 378,
+              "width": 432,
+              "height": 45
+            },
+            "name": "Title 1"
+          },
+          {
+            "type": "pic",
+            "position": {
+              "left": 141,
+              "top": 48,
+              "width": 432,
+              "height": 324
+            },
+            "name": "Picture Placeholder 2"
+          },
+          {
+            "type": "body",
+            "position": {
+              "left": 141,
+              "top": 423,
+              "width": 432,
+              "height": 63
+            },
+            "name": "Text Placeholder 3"
+          }
+        ]
+      }
+    ],
+    "masters": [
+      {
+        "id": "64067b63-b187-4830-880c-76466a409587",
+        "name": "Master 1",
+        "colorScheme": {
+          "bg1": "lt1",
+          "tx1": "dk1",
+          "bg2": "lt2",
+          "tx2": "dk2",
+          "accent1": "accent1",
+          "accent2": "accent2",
+          "accent3": "accent3",
+          "accent4": "accent4",
+          "accent5": "accent5",
+          "accent6": "accent6",
+          "hlink": "hlink",
+          "folHlink": "folHlink"
+        }
+      }
+    ]
+  }
+}

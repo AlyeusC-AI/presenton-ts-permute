@@ -1,0 +1,29 @@
+# Source files (only ship dist/)
+src/
+examples/
+temp/
+output/
+
+# Config files
+tsconfig.json
+.gitignore
+
+# Documentation (except README)
+docs/
+
+# Test files
+*.test.ts
+*.spec.ts
+__tests__/
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
+*.log
+
+
+
